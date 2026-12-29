@@ -358,9 +358,9 @@
         "alt": "Caroline smiling in a mirror selfie"
       },
       {
-        "file": "owner-04-white-top-cap-DMd2Pdip9CG.jpg",
-        "alt": "Caroline wearing a white top and baseball cap",
-        "position": "center 20%"
+        "file": "training-01-leg-machine-DMvsZd9p1pJ.jpg",
+        "alt": "Caroline training in a gym studio",
+        "position": "center 35%"
       },
       {
         "file": "training-04-cream-tank-locker-DOPB4BZibvR.jpg",
@@ -404,20 +404,40 @@
     },
     "services": {
       "online": {
-        "file": "action-01-outdoor-walk-DM6c_ngJneI.jpg",
-        "alt": "Caroline out for a walk in a white cap and top",
-        "position": "center 70%"
+        "file": "training-05-grey-hoodie-locker-DOPB4BZibvR.jpg",
+        "position": "center 22%",
+        "alt": "Caroline wearing a grey hoodie and headphones at the gym"
       },
       "inPerson": {
-        "file": "training-01-leg-machine-DMvsZd9p1pJ.jpg",
-        "alt": "Caroline training in a gym studio",
-        "position": "center 35%"
+        "file": "owner-04-white-top-cap-DMd2Pdip9CG.jpg",
+        "alt": "Caroline wearing a white top and baseball cap",
+        "position": "center 25%"
       },
       "hybrid": {
         "file": "action-02-jumping-studio-DMvsZd9p1pJ.jpg",
         "alt": "Caroline jumping during a workout in a studio",
-        "position": "center 35%"
+        "position": "center 25%"
       }
-    }
+    },
+    "results": [
+      {
+        "file": "action-01-outdoor-walk-DM6c_ngJneI.jpg",
+        "alt": "Caroline out for a walk in a white cap and top",
+        "position": "center 70%",
+        "label": "movement"
+      },
+      {
+        "file": "owner-08-headphones-sauna-DH6sCyapL17.jpg",
+        "label": "consistency"
+      },
+      {
+        "file": "training-06-brown-top-mirror-DM-4L04JGwl.jpg",
+        "label": "training"
+      },
+      {
+        "file": "owner-09-black-sweatshirt-DM-4L04JGwl.jpg",
+        "label": "consistency"
+      }
+    ]
   }
 }

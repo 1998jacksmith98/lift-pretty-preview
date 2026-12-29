@@ -1674,3 +1674,18 @@ a:hover {
     font-size: 0.8rem;
   }
 }
+
+/* Keep service photos clear above the card text. */
+.service {
+  background: var(--ink);
+  padding-top: 320px;
+  border-radius: 3px;
+}
+.service__bg {
+  bottom: auto;
+  height: 310px;
+  overflow: hidden;
+}
+.service__bg::after {
+  background: linear-gradient(180deg, transparent 75%, var(--ink) 100%);
+}
