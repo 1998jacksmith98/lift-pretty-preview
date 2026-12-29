@@ -1,0 +1,443 @@
+{
+  "tradingName": "Lift Pretty",
+  "wordmark": {
+    "first": "Lift",
+    "middle": null,
+    "last": "Pretty"
+  },
+  "firstName": "Caroline",
+  "fullName": "Caroline",
+  "instagram": {
+    "handle": "liftprettyy",
+    "url": "https://www.instagram.com/liftprettyy/"
+  },
+  "location": {
+    "area": "Illinois",
+    "region": "USA"
+  },
+  "faviconInitials": "LP",
+  "colours": {
+    "accent": "#5F5142",
+    "accentLight": "#CCCCCB",
+    "dark": "#241D17",
+    "offWhite": "#E5E7E7"
+  },
+  "meta": {
+    "title": "Lift Pretty | Strength Training with Caroline in Illinois & Online",
+    "description": "Lift Pretty with Caroline: strength training and nutrition guidance, in person in Illinois, online or hybrid. Get in touch to plan your training.",
+    "url": "https://lift-pretty-preview.vercel.app",
+    "ogTitle": null,
+    "ogDescription": null,
+    "twitterTitle": null,
+    "twitterDescription": null
+  },
+  "navigation": {
+    "desktop": [
+      {
+        "label": "Story",
+        "href": "#story"
+      },
+      {
+        "label": "Training",
+        "href": "#services"
+      },
+      {
+        "label": "Online",
+        "href": "#online"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Enquire",
+        "href": "#enquire"
+      }
+    ],
+    "mobile": [
+      {
+        "label": "My story",
+        "href": "#story"
+      },
+      {
+        "label": "Train with me",
+        "href": "#train"
+      },
+      {
+        "label": "Ways to train",
+        "href": "#services"
+      },
+      {
+        "label": "Online coaching",
+        "href": "#online"
+      },
+      {
+        "label": "The work",
+        "href": "#results"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Enquire",
+        "href": "#enquire"
+      }
+    ]
+  },
+  "mobileCta": [
+    {
+      "label": "Get in touch",
+      "href": "#enquire"
+    },
+    {
+      "label": "Online coaching",
+      "href": "#online"
+    }
+  ],
+  "hero": {
+    "eyebrow": "[[locationDisplay]]",
+    "headline": {
+      "text": "Lift pretty.",
+      "accent": "Make it a lifestyle."
+    },
+    "subline": "I’m Caroline. I love strength training, from arm day to leg day. Train with me in person in Illinois, online or with a mix of both.",
+    "primaryCta": "Train with me",
+    "secondaryCta": "See online coaching"
+  },
+  "story": {
+    "eyebrow": "My story",
+    "headline": {
+      "text": "Hi, I’m Caroline.",
+      "accent": "Welcome to Lift Pretty."
+    },
+    "paragraphs": [
+      "I have a BS in Nutrition & Exercise, and lifting is a big part of my life. On Lift Pretty, I share my own workouts: shoulders, back, glutes and legs. Arm day? That’s still one of my “top 10 best feelings”.",
+      "My faith is a big part of who I am, and I’m grateful to be able to do what I love. For me, training isn’t just about what happens in one session at the gym. “It’s a lifestyle.”",
+      "I’ve also put together two free guides, one on tracking macros for beginners and one on training glutes, to make the basics easier to understand. With Lift Pretty coaching, we can go further and build a routine around your goals and your week."
+    ],
+    "credentials": [
+      "BS Nutrition & Exercise"
+    ],
+    "specialisms": [
+      "Strength training",
+      "Shoulders & back",
+      "Glutes & legs",
+      "Macro tracking"
+    ]
+  },
+  "train": {
+    "eyebrow": "How I coach",
+    "headline": {
+      "text": "Every session",
+      "accent": "has a purpose."
+    },
+    "intro": "Upper body, lower body, and everything that supports them. We’ll put together training and nutrition habits you can stick with, wherever you choose to work with me.",
+    "points": [
+      {
+        "title": "Strength, head to toe",
+        "text": "Structured sessions for shoulders, back, arms, glutes and legs."
+      },
+      {
+        "title": "Nutrition made simple",
+        "text": "Clear guidance on macros and eating to support your training."
+      },
+      {
+        "title": "A sustainable lifestyle",
+        "text": "Steady progress and a routine that fits around your week."
+      }
+    ],
+    "video": {
+      "file": "auto",
+      "alt": "Caroline in a white workout top and camouflage trousers",
+      "posterTime": 0
+    }
+  },
+  "services": {
+    "eyebrow": "Ways to train",
+    "headline": {
+      "text": "Three ways to",
+      "accent": "lift pretty."
+    },
+    "intro": "Choose face-to-face coaching, online coaching or a mix of both.",
+    "items": {
+      "inPerson": {
+        "introTitle": "In person",
+        "introText": "1:1 strength sessions in [[area]], with hands-on guidance on every lift.",
+        "title": "In-person PT",
+        "text": "1:1 personal training in [[location]]. We’ll work through upper and lower body sessions together, focusing on technique and building strength.",
+        "tag": null,
+        "featured": false,
+        "cta": "Enquire for pricing",
+        "ctaHref": "#enquire",
+        "formOption": "In-person PT ([[area]])"
+      },
+      "online": {
+        "introTitle": "Online",
+        "introText": "Your own strength plan, nutrition guidance and check-ins, wherever you train.",
+        "title": "Online coaching",
+        "text": "A personalised strength programme, form-check videos, macro guidance and regular check-ins, whether you train at the gym or at home.",
+        "tag": null,
+        "featured": true,
+        "cta": "How it works",
+        "ctaHref": "#online",
+        "formOption": "Online coaching"
+      },
+      "hybrid": {
+        "introTitle": "Hybrid",
+        "introText": "Face-to-face sessions in [[area]], with online support in between.",
+        "title": "Hybrid",
+        "text": "Meet me in person to work on your lifts, then keep the momentum going with online coaching and check-ins between sessions.",
+        "tag": null,
+        "featured": false,
+        "cta": "Ask about hybrid",
+        "ctaHref": "#enquire",
+        "formOption": "Hybrid"
+      }
+    }
+  },
+  "online": {
+    "eyebrow": "Online coaching",
+    "headline": {
+      "text": "Lift with me,",
+      "accent": "wherever you are."
+    },
+    "intro": "Take Lift Pretty with you to any gym, or train at home. Whether you’re in Illinois or somewhere else entirely, I’ll help you build a strength routine that becomes part of your lifestyle.",
+    "benefitsTitle": "What you get",
+    "benefits": [
+      {
+        "title": "Personalised strength programme",
+        "text": "upper and lower body sessions planned around your goals, equipment and schedule."
+      },
+      {
+        "title": "Weekly check-ins",
+        "text": "we see what’s working and adjust your plan."
+      },
+      {
+        "title": "Form-check videos",
+        "text": "send me a clip of your lifts and get clear feedback on technique."
+      },
+      {
+        "title": "Macro & nutrition guidance",
+        "text": "practical advice on fuelling your training without overcomplicating food."
+      },
+      {
+        "title": "Messaging support",
+        "text": "ask me questions between sessions."
+      }
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "title": "Let’s have a chat",
+        "text": "Tell me about your goals, your experience, your equipment and how many days you can train."
+      },
+      {
+        "title": "Get your plan",
+        "text": "I’ll put together your training programme and explain how to follow it."
+      },
+      {
+        "title": "Train and check in",
+        "text": "Follow your sessions, send form checks and tell me how the week went."
+      },
+      {
+        "title": "Keep building",
+        "text": "We review your progress together and adjust what comes next."
+      }
+    ],
+    "audienceTitle": "Who it’s for",
+    "audience": [
+      {
+        "title": "New to lifting",
+        "text": "You want to know what to do in the gym and why you’re doing it."
+      },
+      {
+        "title": "Training outside [[area]]",
+        "text": "You want my coaching without needing to meet in person."
+      },
+      {
+        "title": "Ready for more structure",
+        "text": "You already lift and want a clearer plan for your training and nutrition."
+      }
+    ],
+    "cta": "Enquire for pricing"
+  },
+  "gallery": {
+    "eyebrow": "The Lift Pretty feed",
+    "headline": {
+      "text": "Arm days, leg days",
+      "accent": "and everything between."
+    },
+    "hint": "Swipe →"
+  },
+  "results": {
+    "eyebrow": "My training lifestyle",
+    "headline": {
+      "text": "Show up. Lift.",
+      "accent": "Repeat."
+    },
+    "intro": "A look at the sessions, outfits and everyday moments that make training part of my life. You don’t need to be perfect to start. You just need to start.",
+    "note": "Whether you’re walking into a gym for the first time or looking to take your lifting further, we’ll start from where you are."
+  },
+  "kit": {
+    "title": "My discount codes",
+    "text": "Use LIFTPRETTY for Raw Nutrition and CAB50 for Bucked Up.",
+    "url": "https://bckd.co/i9IUTpX",
+    "linkLabel": "Shop Bucked Up"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "headline": {
+      "text": "Questions?",
+      "accent": "I’ve got you."
+    },
+    "items": [
+      {
+        "question": "Do I need lifting experience?",
+        "answer": "No. If you’re just starting out, we’ll begin with the basics and build your confidence. If you already train, we’ll work from what you’re doing now."
+      },
+      {
+        "question": "What kind of training do you coach?",
+        "answer": "Mainly strength training, including shoulders, back, arms, glutes and legs. We tailor the sessions to your goals and the time you have."
+      },
+      {
+        "question": "Do you help with nutrition?",
+        "answer": "Yes. I have a BS in Nutrition & Exercise, and I can help you understand macros and build eating habits that support your training."
+      },
+      {
+        "question": "Where do in-person sessions happen?",
+        "answer": "In [[location]]. Get in touch and we can agree on a suitable place and time."
+      },
+      {
+        "question": "What do I need for online coaching?",
+        "answer": "Tell me where you train and what equipment you have. You can follow your programme at the gym or at home, and send videos when you want feedback on your form."
+      },
+      {
+        "question": "What’s the difference between hybrid and online?",
+        "answer": "Online coaching is fully remote. Hybrid coaching combines online support with face-to-face sessions in [[area]]."
+      },
+      {
+        "question": "How do I get started?",
+        "answer": "Send an enquiry below or DM me on Instagram at [[instagram]]. Tell me whether you’re interested in in-person, online or hybrid coaching."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Enquire",
+    "headline": {
+      "text": "Ready to",
+      "accent": "lift pretty?"
+    },
+    "intro": "Tell me what you’re aiming for. If you’re not sure whether in-person, online or hybrid is right for you, we can work that out together.",
+    "instagramLink": "DM me on Instagram",
+    "instagramButton": "DM on Instagram",
+    "submit": "Send enquiry",
+    "note": "Preview form — messages aren’t sent from this page yet.",
+    "messagePlaceholder": "Your goals, your experience and how you’d like to train…",
+    "successTitle": "Got it — thank you.",
+    "successText": "This is a preview site, so nothing was emailed. For a real reply, DM me on Instagram and I’ll pick it up there."
+  },
+  "images": {
+    "auto": true,
+    "hero": {
+      "file": "hero-01.jpg",
+      "alt": "Caroline in a white workout top and dark trousers"
+    },
+    "storyPortrait": {
+      "file": "owner-01-smiling-black-top-DM-4L04JGwl.jpg",
+      "alt": "Caroline smiling, wearing a black top"
+    },
+    "storySecond": {
+      "file": "owner-06-white-tee-blue-shorts-DMvsZd9p1pJ.jpg",
+      "alt": "Caroline flexing in a white T-shirt and blue shorts",
+      "position": "center 25%"
+    },
+    "gallery": [
+      {
+        "file": "hero-02.jpg",
+        "alt": "Caroline smiling in a mirror selfie"
+      },
+      {
+        "file": "training-01-leg-machine-DMvsZd9p1pJ.jpg",
+        "alt": "Caroline training in a gym studio",
+        "position": "center 35%"
+      },
+      {
+        "file": "training-04-cream-tank-locker-DOPB4BZibvR.jpg",
+        "alt": "Caroline at the gym in a cream tank top and cap",
+        "position": "center 20%"
+      },
+      {
+        "file": "owner-05-black-tee-mirror-DM6c_ngJneI.jpg",
+        "alt": "Caroline in a black T-shirt holding her phone",
+        "position": "center 20%"
+      },
+      {
+        "file": "owner-07-beige-hoodie-DOPB4BZibvR.jpg",
+        "alt": "Caroline wearing a beige hoodie and headphones",
+        "position": "center 20%"
+      },
+      {
+        "file": "training-02-black-tee-locker-DM6c_ngJneI.jpg",
+        "alt": "Caroline in a black gym T-shirt",
+        "position": "center 20%"
+      },
+      {
+        "file": "hero-03.jpg",
+        "alt": "Caroline in a white top and camouflage trousers"
+      },
+      {
+        "file": "owner-03-car-hoodie-DQXQaJKCdaE.jpg",
+        "alt": "Caroline in a grey hoodie",
+        "position": "center 30%"
+      },
+      {
+        "file": "training-03-blue-camo-selfie-DH6sCyapL17.jpg",
+        "alt": "Caroline flexing in the gym",
+        "position": "center 30%"
+      }
+    ],
+    "online": {
+      "file": "owner-02-black-workout-portrait-DPzSxQTEa5U.jpg",
+      "alt": "Caroline smiling in a black workout outfit",
+      "position": "center 25%"
+    },
+    "services": {
+      "online": {
+        "file": "training-05-grey-hoodie-locker-DOPB4BZibvR.jpg",
+        "position": "center 22%",
+        "alt": "Caroline wearing a grey hoodie and headphones at the gym"
+      },
+      "inPerson": {
+        "file": "owner-04-white-top-cap-DMd2Pdip9CG.jpg",
+        "alt": "Caroline wearing a white top and baseball cap",
+        "position": "center 25%"
+      },
+      "hybrid": {
+        "file": "action-02-jumping-studio-DMvsZd9p1pJ.jpg",
+        "alt": "Caroline jumping during a workout in a studio",
+        "position": "center 25%"
+      }
+    },
+    "results": [
+      {
+        "file": "action-01-outdoor-walk-DM6c_ngJneI.jpg",
+        "alt": "Caroline out for a walk in a white cap and top",
+        "position": "center 70%",
+        "label": "movement"
+      },
+      {
+        "file": "owner-08-headphones-sauna-DH6sCyapL17.jpg",
+        "label": "consistency"
+      },
+      {
+        "file": "training-06-brown-top-mirror-DM-4L04JGwl.jpg",
+        "label": "training"
+      },
+      {
+        "file": "owner-09-black-sweatshirt-DM-4L04JGwl.jpg",
+        "label": "consistency"
+      }
+    ]
+  }
+}

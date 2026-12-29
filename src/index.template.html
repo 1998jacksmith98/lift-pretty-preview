@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{m.title}}</title>
+    {{#if m.description}}
+    <meta name="description" content="{{m.description}}" />
+    {{/if}}
+    <meta name="theme-color" content="{{colours.dark}}" />
+    {{#if m.url}}
+    <link rel="canonical" href="{{m.url}}" />
+    {{/if}}
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/img/apple-touch.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{m.ogTitle}}" />
+    <meta property="og:description" content="{{m.ogDescription}}" />
+    <meta property="og:image" content="{{m.image}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{m.twitterTitle}}" />
+    <meta name="twitter:description" content="{{m.twitterDescription}}" />
+    <meta name="twitter:image" content="{{m.image}}" />
+    <link rel="preload" href="./assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    {{#if img.hero}}
+    <link rel="preload" href="{{img.hero.large}}" as="image" type="image/webp" imagesrcset="{{img.hero.small}} 640w, {{img.hero.large}} 1080w" imagesizes="100vw" />
+    {{/if}}
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header site-header--hero" data-header>
+      <a class="wordmark" href="#top" aria-label="{{c.tradingName}} home">
+        {{{raw.wordmark}}}
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        {{#each nav.desktop as n}}
+        <a href="{{n.href}}" data-nav-link>{{n.label}}</a>
+        {{/each}}
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-overlay" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="nav-overlay" id="nav-overlay" hidden>
+      <nav aria-label="Mobile">
+        {{#each nav.mobile as n}}
+        <a href="{{n.href}}" data-nav-link>{{n.label}}</a>
+        {{/each}}
+      </nav>
+      {{#if c.location.display}}
+      <p class="nav-overlay__meta">
+        {{c.location.display}}{{#if c.instagram}}<br />
+        <a href="{{c.instagram.url}}" target="_blank" rel="noopener noreferrer">{{c.instagram.at}}</a>{{/if}}
+      </p>
+      {{else}}
+      {{#if c.instagram}}
+      <p class="nav-overlay__meta"><a href="{{c.instagram.url}}" target="_blank" rel="noopener noreferrer">{{c.instagram.at}}</a></p>
+      {{/if}}
+      {{/if}}
+    </div>
+
+    {{#if mobileCta}}
+    <div class="mobile-cta" aria-label="Quick actions">
+      {{#each mobileCta as n}}
+      <a class="btn {{#if n.loop.first}}btn--primary{{else}}btn--ghost{{/if}}" href="{{n.href}}">{{n.label}}</a>
+      {{/each}}
+    </div>
+    {{/if}}
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero{{#unless img.hero}} hero--plain{{/unless}}" id="top" aria-label="Introduction">
+        {{#if img.hero}}
+        <div class="hero__media">
+          {{{raw.hero}}}
+          <div class="hero__scrim" aria-hidden="true"></div>
+        </div>
+        {{/if}}
+        <div class="hero__content">
+          {{#if hero.eyebrow}}
+          <p class="hero__location">{{hero.eyebrow}}</p>
+          {{/if}}
+          <h1 class="headline">{{{raw.heroHeadline}}}</h1>
+          {{#if hero.subline}}
+          <p class="lede">{{hero.subline}}</p>
+          {{/if}}
+          {{#if hero.primaryCta}}
+          <div class="hero__ctas">
+            <a class="btn btn--blush" href="#enquire">{{hero.primaryCta}}</a>
+            {{#if hero.secondaryCta}}
+            <a class="btn btn--light" href="{{links.secondary}}">{{hero.secondaryCta}}</a>
+            {{/if}}
+          </div>
+          {{else}}
+          {{#if hero.secondaryCta}}
+          <div class="hero__ctas">
+            <a class="btn btn--light" href="{{links.secondary}}">{{hero.secondaryCta}}</a>
+          </div>
+          {{/if}}
+          {{/if}}
+        </div>
+      </section>
+
+      <!-- INTRO -->
+      {{#if show.intro}}
+      <section class="intro-strip" aria-label="At a glance">
+        <div class="container intro-strip__grid">
+          {{#each intro as item}}
+          <div data-reveal>
+            {{#if item.introTitle}}<h2>{{item.introTitle}}</h2>{{/if}}
+            {{#if item.introText}}<p>{{item.introText}}</p>{{/if}}
+          </div>
+          {{/each}}
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- STORY -->
+      {{#if show.story}}
+      <section class="section story" id="story">
+        <div class="container split split--reverse split--story{{#unless storyImageCount}} split--single{{/unless}}">
+          <div class="story__copy" data-reveal>
+            {{#if s.story.eyebrow}}<p class="eyebrow">{{s.story.eyebrow}}</p>{{/if}}
+            {{#if raw.storyHeadline}}<h2 class="headline">{{{raw.storyHeadline}}}</h2>{{/if}}
+            {{#each s.story.paragraphs as p}}
+            <p>{{p.value}}</p>
+            {{/each}}
+            {{#if s.story.credentials}}
+            <div class="story__creds" aria-label="Credentials">
+              {{#each s.story.credentials as chip}}<span class="chip chip--credential">{{chip.value}}</span>{{/each}}
+            </div>
+            {{/if}}
+            {{#if s.story.specialisms}}
+            <div class="story__creds" aria-label="Specialisms">
+              {{#each s.story.specialisms as chip}}
+              <span class="chip">{{chip.value}}</span>
+              {{/each}}
+            </div>
+            {{/if}}
+          </div>
+          {{#if storyImageCount}}
+          <div class="story__stack{{#if storySingle}} story__stack--single{{/if}}" data-reveal="slow">
+            {{#if raw.storyPortrait}}<div class="media-frame">{{{raw.storyPortrait}}}</div>{{/if}}
+            {{#if raw.storySecond}}<div class="media-frame">{{{raw.storySecond}}}</div>{{/if}}
+          </div>
+          {{/if}}
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- TRAIN / VIDEO -->
+      {{#if show.train}}
+      <section class="section train" id="train">
+        <div class="container train__layout{{#if trainSingle}} train__layout--single{{/if}}">
+          <div data-reveal>
+            {{#if s.train.eyebrow}}<p class="eyebrow">{{s.train.eyebrow}}</p>{{/if}}
+            {{#if raw.trainHeadline}}<h2 class="headline">{{{raw.trainHeadline}}}</h2>{{/if}}
+            {{#if s.train.intro}}<p class="lede">{{s.train.intro}}</p>{{/if}}
+            {{#if s.train.points}}
+            <ul class="train__points">
+              {{#each s.train.points as p}}
+              <li>
+                <span class="tick" aria-hidden="true">✓</span>
+                <div>
+                  <strong>{{p.title}}</strong>
+                  {{p.text}}
+                </div>
+              </li>
+              {{/each}}
+            </ul>
+            {{/if}}
+          </div>
+          {{#unless trainSingle}}
+          <div data-reveal="slow">
+            <div class="video-shell">
+              {{#if video}}
+              <video
+                class="train-video"
+                {{#if poster}}poster="{{poster.small}}"{{/if}}
+                preload="metadata"
+                muted
+                loop
+                playsinline
+                autoplay
+                aria-label="{{video.alt}}"
+              >
+                <source src="{{video.src}}" type="{{video.type}}" />
+              </video>
+              {{else}}
+              {{{raw.poster}}}
+              {{/if}}
+            </div>
+          </div>
+          {{/unless}}
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- SERVICES -->
+      {{#if show.services}}
+      <section class="section services" id="services">
+        <div class="container">
+          <div data-reveal>
+            {{#if s.services.eyebrow}}<p class="eyebrow">{{s.services.eyebrow}}</p>{{/if}}
+            {{#if raw.servicesHeadline}}<h2 class="headline">{{{raw.servicesHeadline}}}</h2>{{/if}}
+            {{#if s.services.intro}}<p class="lede">{{s.services.intro}}</p>{{/if}}
+          </div>
+          <div class="services__grid{{serviceClass}}">
+            {{#each services as service}}
+            <article class="service{{#if service.featured}} service--featured{{/if}}{{#unless service.picture}} service--plain{{/unless}}" data-reveal>
+              {{#if service.tag}}<span class="service__tag">{{service.tag}}</span>{{/if}}
+              {{#if service.picture}}
+              <div class="service__bg">{{{service.picture}}}</div>
+              {{/if}}
+              <h3>{{service.title}}</h3>
+              {{#if service.text}}<p>{{service.text}}</p>{{/if}}
+              {{#if service.cta}}<a class="btn {{service.buttonClass}}" href="{{service.href}}">{{service.cta}}</a>{{/if}}
+            </article>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- ONLINE DEEP DIVE -->
+      {{#if show.online}}
+      <section class="section online" id="online">
+        <div class="container">
+          <div data-reveal>
+            {{#if s.online.eyebrow}}<p class="eyebrow">{{s.online.eyebrow}}</p>{{/if}}
+            {{#if raw.onlineHeadline}}<h2 class="headline">{{{raw.onlineHeadline}}}</h2>{{/if}}
+            {{#if s.online.intro}}<p class="lede">{{s.online.intro}}</p>{{/if}}
+          </div>
+
+          <div class="online__grid{{#unless onlineLeft}} online__grid--single{{/unless}}">
+            {{#if onlineLeft}}
+            <div data-reveal>
+              {{#if s.online.benefits}}
+              <h3 class="sr-only">{{s.online.benefitsTitle}}</h3>
+              <p class="eyebrow" style="color: var(--blush)">{{s.online.benefitsTitle}}</p>
+              <ul class="offer-list">
+                {{#each s.online.benefits as b}}
+                <li>
+                  <span aria-hidden="true">{{b.loop.number}}</span>
+                  <div><strong>{{b.title}}</strong>{{#if b.text}} — {{b.text}}{{/if}}</div>
+                </li>
+                {{/each}}
+              </ul>
+              {{/if}}
+
+              {{#if s.online.steps}}
+              <p class="eyebrow" style="{{#if s.online.benefits}}margin-top: 2.25rem; {{/if}}color: var(--blush)">{{s.online.stepsTitle}}</p>
+              <ol class="steps">
+                {{#each s.online.steps as step}}
+                <li>
+                  <div>
+                    <strong>{{step.title}}</strong>
+                    {{#if step.text}}<p>{{step.text}}</p>{{/if}}
+                  </div>
+                </li>
+                {{/each}}
+              </ol>
+              {{/if}}
+            </div>
+            {{/if}}
+
+            <aside class="online__aside" data-reveal="slow">
+              {{#if raw.online}}<div class="media-frame">{{{raw.online}}}</div>{{/if}}
+              {{#if s.online.audience}}
+              <p class="eyebrow" style="color: var(--blush)">{{s.online.audienceTitle}}</p>
+              <div class="audience">
+                {{#each s.online.audience as a}}
+                <div class="audience__item">
+                  <strong>{{a.title}}</strong>
+                  {{#if a.text}}<p>{{a.text}}</p>{{/if}}
+                </div>
+                {{/each}}
+              </div>
+              {{/if}}
+              <div class="btn-row" style="margin-top: 1.5rem">
+                {{#if s.online.cta}}<a class="btn btn--blush" href="#enquire">{{s.online.cta}}</a>{{/if}}
+                {{#if c.instagram}}
+                <a
+                  class="btn btn--ghost"
+                  style="border-color: rgba(var(--off-rgb), 0.28); color: var(--off)"
+                  href="{{c.instagram.url}}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DM on Instagram</a
+                >
+                {{/if}}
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- GALLERY -->
+      {{#if show.gallery}}
+      <section class="section gallery" id="gallery" aria-label="Photo gallery">
+        <div class="container gallery__head" data-reveal>
+          <div>
+            {{#if s.gallery.eyebrow}}<p class="eyebrow">{{s.gallery.eyebrow}}</p>{{/if}}
+            {{#if raw.galleryHeadline}}<h2 class="headline" style="font-size: clamp(2rem, 5vw, 3.2rem)">{{{raw.galleryHeadline}}}</h2>{{/if}}
+          </div>
+          {{#if s.gallery.hint}}<p class="gallery__hint">{{s.gallery.hint}}</p>{{/if}}
+        </div>
+        <div class="gallery-rail" tabindex="0" aria-label="Scrollable photo strip">
+          {{#each gallery as g}}
+          <figure><div class="media-frame">{{{g.picture}}}</div></figure>
+          {{/each}}
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- RESULTS -->
+      {{#if show.results}}
+      <section class="section results" id="results">
+        <div class="container">
+          <div data-reveal>
+            {{#if s.results.eyebrow}}<p class="eyebrow">{{s.results.eyebrow}}</p>{{/if}}
+            {{#if raw.resultsHeadline}}<h2 class="headline">{{{raw.resultsHeadline}}}</h2>{{/if}}
+            {{#if s.results.intro}}<p class="lede">{{s.results.intro}}</p>{{/if}}
+          </div>
+          <div class="results__grid">
+            {{#each results as r}}
+            <div class="tile" data-reveal>
+              {{{r.picture}}}
+              {{#if r.label}}<span class="tile__label">{{r.label}}</span>{{/if}}
+            </div>
+            {{/each}}
+          </div>
+          {{#if s.results.note}}<p class="results__note" data-reveal>{{s.results.note}}</p>{{/if}}
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- KIT -->
+      {{#if show.kit}}
+      <section class="kit" aria-label="Kit">
+        <div class="container">
+          <div class="kit__inner" data-reveal>
+            <p>{{#if kit.title}}<strong>{{kit.title}}</strong>{{#if kit.text}} — {{/if}}{{/if}}{{kit.text}}</p>
+            {{#if kit.linkUrl}}
+            <a class="ig-link" href="{{kit.linkUrl}}" target="_blank" rel="{{#if kit.custom}}sponsored noopener noreferrer{{else}}noopener noreferrer{{/if}}">
+              {{#unless kit.custom}}{{{raw.instagramIcon}}}{{/unless}}
+              {{kit.linkLabel}}
+            </a>
+            {{/if}}
+          </div>
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- FAQ -->
+      {{#if show.faq}}
+      <section class="section section--tight" id="faq">
+        <div class="container" style="max-width: 760px">
+          <div data-reveal>
+            {{#if s.faq.eyebrow}}<p class="eyebrow">{{s.faq.eyebrow}}</p>{{/if}}
+            {{#if raw.faqHeadline}}<h2 class="headline" style="font-size: clamp(2rem, 5vw, 3.2rem)">{{{raw.faqHeadline}}}</h2>{{/if}}
+          </div>
+          <div class="faq-list" data-reveal>
+            {{#each s.faq.items as f}}
+            <div class="faq-item{{#if f.loop.first}} is-open{{/if}}">
+              <button class="faq-q" type="button" aria-expanded="{{#if f.loop.first}}true{{else}}false{{/if}}">{{f.question}}</button>
+              <div class="faq-a">{{f.answer}}</div>
+            </div>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+      {{/if}}
+
+      <!-- CONTACT -->
+      <section class="section contact" id="enquire">
+        <div class="container contact__grid">
+          <div data-reveal>
+            {{#if contact.eyebrow}}<p class="eyebrow">{{contact.eyebrow}}</p>{{/if}}
+            {{#if raw.contactHeadline}}<h2 class="headline">{{{raw.contactHeadline}}}</h2>{{/if}}
+            {{#if contact.intro}}<p class="lede">{{contact.intro}}</p>{{/if}}
+            {{#if c.instagram}}
+            <p style="margin-top: 1.5rem">
+              <a class="ig-link" href="{{c.instagram.url}}" target="_blank" rel="noopener noreferrer">
+                {{{raw.instagramIcon}}}
+                {{contact.instagramLink}}
+              </a>
+            </p>
+            {{/if}}
+          </div>
+
+          <div class="form-wrap" data-reveal>
+            <form id="enquire-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
+                </div>
+                <div class="field">
+                  <label for="goal">I’m interested in</label>
+                  <select id="goal" name="goal" required>
+                    <option value="" disabled selected>Choose one</option>
+                    {{#each services as service}}
+                    <option value="{{service.value}}">{{service.formOption}}</option>
+                    {{/each}}
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" required placeholder="{{contact.messagePlaceholder}}"></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn--primary btn--block" type="submit">{{contact.submit}}</button>
+                {{#if c.instagram}}
+                <a class="btn btn--ghost btn--block" href="{{c.instagram.url}}" target="_blank" rel="noopener noreferrer">{{contact.instagramButton}}</a>
+                {{/if}}
+              </div>
+              {{#if contact.note}}<p class="form-note">{{contact.note}}</p>{{/if}}
+            </form>
+
+            <div class="form-success" hidden tabindex="-1">
+              <h3>{{contact.successTitle}}</h3>
+              <p>{{contact.successText}}</p>
+              <div class="btn-row">
+                {{#if c.instagram}}
+                <a class="btn btn--blush" href="{{c.instagram.url}}" target="_blank" rel="noopener noreferrer">Open Instagram</a>
+                {{/if}}
+                <button class="btn btn--ghost" type="button" data-reset-form>Send another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="wordmark" href="#top">
+          {{{raw.wordmark}}}
+        </a>
+        {{#if c.instagram}}
+        <a class="footer-social" href="{{c.instagram.url}}" target="_blank" rel="noopener noreferrer" aria-label="{{c.tradingName}} on Instagram">
+          {{{raw.instagramIcon}}}
+          {{c.instagram.at}}
+        </a>
+        {{/if}}
+        <p class="footer-credit">
+          Website built by
+          <a href="https://halfpennydigital.co.uk/" target="_blank" rel="noopener noreferrer">Halfpenny Digital</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>

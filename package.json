@@ -1,0 +1,17 @@
+{
+  "name": "pt-preview-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "map": "node scripts/build.mjs --print-auto"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
